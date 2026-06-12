@@ -16,7 +16,7 @@ Tecnologias
 
 Flutter + Dart
 Pacote http para chamadas na API
-Pacote cached_network_image para carregar as imagens
+
 
 
 API
